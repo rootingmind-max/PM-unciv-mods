@@ -1,0 +1,114 @@
+[
+ {
+  "columnNumber": 5,
+  "era": "Medieval era",
+  "techCost": 110,
+  "buildingCost": 110,
+  "wonderCost": 110,
+  "techs": [
+   {
+    "name": "Fixer Contracts",
+    "row": 11,
+    "prerequisites": [
+     "Banking"
+    ],
+    "quote": "Hợp đồng Fixer: mọi thứ đều có giá."
+   }
+  ]
+ },
+ {
+  "columnNumber": 5,
+  "era": "Renaissance era",
+  "techCost": 150,
+  "buildingCost": 150,
+  "wonderCost": 150,
+  "techs": [
+   {
+    "name": "Archival Science",
+    "row": 12,
+    "prerequisites": [
+     "Education"
+    ],
+    "quote": "Sách là tri thức, tri thức là quyền lực."
+   }
+  ]
+ },
+ {
+  "columnNumber": 7,
+  "era": "Industrial era",
+  "techCost": 240,
+  "buildingCost": 240,
+  "wonderCost": 240,
+  "techs": [
+   {
+    "name": "Enkephalin Extraction",
+    "row": 11,
+    "prerequisites": [
+     "Electricity"
+    ],
+    "quote": "Năng lượng chiết ra từ nỗi đau con người."
+   }
+  ]
+ },
+ {
+  "columnNumber": 8,
+  "era": "Industrial era",
+  "techCost": 300,
+  "buildingCost": 300,
+  "wonderCost": 300,
+  "techs": [
+   {
+    "name": "Abnormality Research",
+    "row": 11,
+    "prerequisites": [
+     "Enkephalin Extraction",
+     "Biology"
+    ],
+    "quote": "Quản lý, nghiên cứu, thu phục."
+   }
+  ]
+ },
+ {
+  "columnNumber": 9,
+  "era": "Modern era",
+  "techCost": 380,
+  "buildingCost": 380,
+  "wonderCost": 380,
+  "techs": [
+   {
+    "name": "Distortion Theory",
+    "row": 12,
+    "prerequisites": [
+     "Abnormality Research"
+    ],
+    "quote": "Khi tâm trí vỡ thành mảnh."
+   },
+   {
+    "name": "E.G.O. Extraction",
+    "row": 11,
+    "prerequisites": [
+     "Abnormality Research",
+     "Rifling"
+    ],
+    "quote": "Vũ khí được rèn từ chính Abnormality."
+   }
+  ]
+ },
+ {
+  "columnNumber": 10,
+  "era": "Atomic era",
+  "techCost": 500,
+  "buildingCost": 500,
+  "wonderCost": 500,
+  "techs": [
+   {
+    "name": "Wing Technology",
+    "row": 11,
+    "prerequisites": [
+     "E.G.O. Extraction"
+    ],
+    "quote": "Trái tim của Thành Phố."
+   }
+  ]
+ }
+]
